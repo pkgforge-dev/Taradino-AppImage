@@ -6,7 +6,7 @@ ARCH=$(uname -m)
 
 echo "Installing package dependencies..."
 echo "---------------------------------------------------------------"
-pacman -Syu --noconfirm cmake fluidsynth sdl2_mixer
+pacman -Syu --noconfirm cmake fluidsynth sdl3
 
 echo "Installing debloated packages..."
 echo "---------------------------------------------------------------"
