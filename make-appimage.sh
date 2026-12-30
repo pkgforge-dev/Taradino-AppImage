@@ -7,8 +7,8 @@ export ARCH
 export OUTPATH=./dist
 export ADD_HOOKS="self-updater.hook"
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
-export ICON=/usr/share/icons/hicolor/scalable/apps/taradino.svg
-export DESKTOP=/usr/share/applications/taradino.desktop
+export ICON=/usr/share/icons/hicolor/128x128/apps/taradino.png
+export DESKTOP=/usr/share/applications/io.github.fabiangreffrath.taradino.desktop
 export STARTUPWMCLASS=taradino
 export DEPLOY_OPENGL=1
 
